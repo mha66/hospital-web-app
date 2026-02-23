@@ -1,0 +1,37 @@
+@model Patient
+
+@{
+    ViewData["Title"] = "Admit Patient";
+}
+
+<div class="container mt-4">
+    <h2>Admit New Patient</h2>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="AddPatient" method="post">
+                
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label">Patient Name</label>
+                    <input asp-for="Name" class="form-control" placeholder="Enter full name" required />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Age" class="form-label">Age</label>
+                    <input asp-for="Age" type="number" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Diagnosis" class="form-label">Diagnosis</label>
+                    <input asp-for="Diagnosis" class="form-control" placeholder="Enter primary diagnosis" required />
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-success">Admit Patient</button>
+                    <a asp-action="GetAllPatients" class="btn btn-secondary ms-2">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

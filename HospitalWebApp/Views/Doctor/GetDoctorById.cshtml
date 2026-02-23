@@ -1,0 +1,26 @@
+@model Doctor
+
+@{
+    ViewData[ "Title"] = "Doctor Details";
+}
+
+<div class="container mt-4">
+    <h2>Doctor Details</h2>
+    <hr />
+    
+    <div class="card" style="width: 25rem;">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Name</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Doctor ID: @Model.Id</h6>
+            
+            <ul class="list-group list-group-flush mt-3">
+                <li class="list-group-item"><strong>Specialty:</strong> @Model.Specialty</li>
+                <li class="list-group-item"><strong>Room Number:</strong> @Model.RoomNumber</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="mt-3">
+        <a asp-action="GetAllDoctors" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
