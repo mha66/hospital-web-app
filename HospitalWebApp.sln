@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HospitalWebApp", "HospitalWebApp\HospitalWebApp.csproj", "{035C15B9-63F3-D2F3-641C-29DECECD108C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{035C15B9-63F3-D2F3-641C-29DECECD108C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{035C15B9-63F3-D2F3-641C-29DECECD108C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{035C15B9-63F3-D2F3-641C-29DECECD108C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{035C15B9-63F3-D2F3-641C-29DECECD108C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F921DEED-7690-4A0E-8E78-11CD678CACFB}
+	EndGlobalSection
+EndGlobal
