@@ -2,6 +2,14 @@
 
 A simple ASP.NET Core MVC web application built to manage hospital records. This project was developed as a learning assignment to demonstrate the implementation of the Model-View-Controller (MVC) architecture, Dependency Injection, and Razor Views in .NET.
 
+## 🖼️ Screenshots
+<img style="width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/a97d0f0b-38de-43bc-b5eb-b427ffe4202d" />
+<img style="width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/5fcb6e4a-34fc-48e0-b3c7-08a636aa2dea" />
+<img style="width: 70%; height: auto;" src="https://github.com/user-attachments/assets/2cc3ad6e-6e1f-4210-9fdf-d86f2ff36088" />
+<img style="width: 70%; height: auto;" src="https://github.com/user-attachments/assets/8541fc35-c783-4d26-b35d-24ca2a7d2a7f" />
+<img style="width: 70%; height: auto;" src="https://github.com/user-attachments/assets/c6ee2163-5a56-4635-a407-9f1e8a1a88af" />
+
+
 ## 🌟 Features
 
 * **Patient Management Portal:**
